@@ -59,7 +59,13 @@ class MakananFragment : Fragment() {
             Makanan(1, "Nasi Goreng", "Nasi digoreng bumbu rempah.", 20000, R.drawable.ic_food_placeholder),
             Makanan(2, "Mie Ayam", "Mie dengan topping ayam manis.", 18000, R.drawable.ic_food_placeholder),
             Makanan(3, "Sate Kambing", "Daging kambing bakar khas Madura.", 35000, R.drawable.ic_food_placeholder),
-            Makanan(4, "Soto Betawi", "Soto kuah santan dengan daging sapi.", 28000, R.drawable.ic_food_placeholder)
+            Makanan(4, "Nasi Goreng", "Nasi digoreng bumbu rempah.", 20000, R.drawable.ic_food_placeholder),
+            Makanan(5, "Sate Maranggi", "Sate yang terbuat dari daging sapi yang empuk.", 18000, R.drawable.ic_food_placeholder),
+            Makanan(6, "Nasi Gorang Magelang", "Nasi digoreng yang dicampur dengan mie.", 35000, R.drawable.ic_food_placeholder),
+            Makanan(7, "Omlet", "Telur yang diisi dengan mie didalamnya.", 20000, R.drawable.ic_food_placeholder),
+            Makanan(8, "Extra Joss Susu", "Minuman yang meningkat semangat membara.", 18000, R.drawable.ic_food_placeholder),
+            Makanan(9, "Nasi Telur Dadar", "Nasi dengan topping telur yang beredar.", 35000, R.drawable.ic_food_placeholder),
+            Makanan(10, "Fanta Susu", "Minuman bersoda bikin kamu tergila-gila.", 28000, R.drawable.ic_food_placeholder)
         )
     }
 }
